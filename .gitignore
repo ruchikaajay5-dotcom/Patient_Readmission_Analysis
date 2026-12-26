@@ -1,0 +1,23 @@
+
+# R session files
+.RData
+.Rhistory
+.Ruserdata
+
+# RStudio project user-specific files
+.Rproj.user/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+~$*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary exports and backups
+*.bak
+*.old
