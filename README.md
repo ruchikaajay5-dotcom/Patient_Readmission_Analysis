@@ -241,3 +241,29 @@ Readmission rates varied across frequently recorded primary, secondary and addit
 ## Conclusion
 
 This project demonstrates an end-to-end approach to healthcare data analysis, combining SQL-based data preparation, statistical exploration in R and interactive reporting in Power BI.
+
+## Dashboard Preview
+
+The Power BI dashboard is organised into four pages covering readmission outcomes, healthcare utilisation, patient and encounter characteristics, and diagnosis analysis.
+
+### 1. Readmission Overview
+
+![Readmission Overview](images/readmission_overview.png)
+
+### 2. Healthcare Utilisation
+
+![Healthcare Utilisation](images/healthcare_utilization.png)
+
+### 3. Patient and Encounter Characteristics
+
+![Patient and Encounter Characteristics](images/patient_and_encounter.png)
+
+### 4. Diagnosis Analysis
+
+**Primary and Secondary Diagnoses**
+
+![Primary and Secondary Diagnosis Analysis](images/diagnosis_a_1_2.png)
+
+**Additional Diagnoses**
+
+![Additional Diagnosis Analysis](images/diagnosis_a_additional.png)
