@@ -223,10 +223,11 @@ The analysis identified several patterns in the eligible encounter cohort.
 
 ### Diagnosis categories
 
-Readmission rates varied across frequently recorded primary, secondary and additional diagnosis categories. The analysis highlights differences between diagnosis groups while considering their encounter frequencies.
+- Readmission rates varied across frequently recorded primary, secondary and additional diagnosis categories.
+- Among the 20 most frequently recorded primary diagnoses, diabetes with neurological manifestations had the highest observed 30-day readmission rate at 18.61%. In the additional diagnosis analysis, it also showed a high rate of 17.88%, followed by chronic kidney disease at 17.36%.
+- Among the selected secondary diagnoses, hypertensive renal disease had the highest observed readmission rate at 15.60%.
 
 *Note: These are descriptive findings from the analysed dataset and should not be interpreted as evidence of causation.*
-
 
 ## Limitations and Considerations
 
